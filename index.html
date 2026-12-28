@@ -47,7 +47,7 @@
     const response = await fetch('https://api.github.com/repos/shravanda/shravan-build-lobby/contents/photos', {headers:{'Accept':'application/vnd.github+json'}});
     if (!response.ok) throw new Error('Photo folder is not available yet');
     const files = await response.json();
-    const photos = files.filter(file => file.type === 'file' && /\\.(png|jpe?g|gif|webp|avif)$/i.test(file.name));
+    const photos = files.filter(file => file.type === 'file' && /\.(png|jpe?g|gif|webp|avif)$/i.test(file.name));
     if (!photos.length) return;
     gallery.replaceChildren();
     photos.forEach(file => {
