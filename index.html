@@ -12,8 +12,8 @@
 .hero{padding:76px 0 48px}.eyebrow{color:var(--cyan);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:12px}.hero h1{font-size:clamp(48px,9vw,86px);line-height:.98;letter-spacing:-.065em;margin:18px 0}.hero h1 span{color:var(--cyan)}.hero p{max-width:620px;color:#bac6da;font-size:19px}.cta{display:inline-flex;gap:10px;align-items:center;margin-top:18px;background:var(--lime);color:#10170a;text-decoration:none;font-weight:800;padding:13px 18px;border-radius:12px;box-shadow:0 8px 30px #c8ff7320}.cta:hover{transform:translateY(-2px)}
 .sectionhead{display:flex;justify-content:space-between;align-items:end;margin:30px 0 16px}.sectionhead h2{font-size:22px;margin:0;letter-spacing:-.03em}.sectionhead small{color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{background:linear-gradient(145deg,#15223a,#101827);border:1px solid var(--line);border-radius:18px;padding:22px;min-height:190px}.icon{font-size:27px}.card h3{font-size:20px;margin:10px 0 6px}.card p{color:#aab8cf;margin:0;font-size:14px}.tag{display:inline-block;margin-top:15px;border:1px solid #3a4962;border-radius:99px;padding:4px 9px;color:var(--cyan);font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
-.note{margin-top:18px;border:1px dashed #40516e;border-radius:16px;padding:17px 20px;color:#b7c4d9;font-size:14px}.bottom{margin-top:45px;border-top:1px solid var(--line);padding-top:22px;display:flex;justify-content:space-between;gap:20px;align-items:center;color:var(--muted);font-size:13px}.bottom strong{color:var(--ink)}
-@media(max-width:620px){.wrap{padding-top:28px}.hero{padding:62px 0 32px}.grid{grid-template-columns:1fr}.card{min-height:auto}.bottom{align-items:flex-start;flex-direction:column}}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.shot{margin:0;border:1px solid var(--line);background:#101827;border-radius:14px;overflow:hidden}.shot img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.shot figcaption{padding:9px 11px;color:#bac6da;font-size:12px;overflow-wrap:anywhere}.upload{display:inline-flex;align-items:center;gap:8px;border:1px solid #536783;color:var(--cyan);text-decoration:none;padding:9px 13px;border-radius:10px;font-size:13px;font-weight:700}.upload:hover{background:#17243a}.empty{grid-column:1/-1;color:var(--muted);border:1px dashed #40516e;border-radius:14px;padding:20px;text-align:center;font-size:14px}.note{margin-top:18px;border:1px dashed #40516e;border-radius:16px;padding:17px 20px;color:#b7c4d9;font-size:14px}.bottom{margin-top:45px;border-top:1px solid var(--line);padding-top:22px;display:flex;justify-content:space-between;gap:20px;align-items:center;color:var(--muted);font-size:13px}.bottom strong{color:var(--ink)}
+@media(max-width:620px){.wrap{padding-top:28px}.hero{padding:62px 0 32px}.grid{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.card{min-height:auto}.bottom{align-items:flex-start;flex-direction:column}}
 </style>
 </head>
 <body>
@@ -27,13 +27,45 @@
   </section>
   <div class="sectionhead"><h2>Currently in my workshop</h2><small>Small builds. Big curiosity.</small></div>
   <section class="grid">
-    <article class="card"><div class="icon">🛠️</div><h3>DeskOS</h3><p>An ESP32-S3 touchscreen desk buddy — clock, interactive pet, media controls and a battery-conscious firmware adventure.</p><span class="tag">Hardware · In progress</span></article>
+    <article class="card"><div class="icon">🛠️</div><h3>DeskOS</h3><p>Now running smoothly: the interactive pet is alive, music playback works, and the touchscreen desk buddy is becoming a real daily-use gadget. Power optimisation continues.</p><span class="tag">Hardware · Working prototype</span></article>
     <article class="card"><div class="icon">🎮</div><h3>Wall Rush</h3><p>A browser-game experiment, with keyboard controls and gameplay feel getting tuned along the way.</p><span class="tag">Game dev · Experiment</span></article>
-    <article class="card"><div class="icon">💻</div><h3>Nexus Command Centre</h3><p>A Python-powered Mac monitoring dashboard that brings system stats into one local view.</p><span class="tag">Python · Prototype</span></article>
+    <article class="card"><div class="icon">💻</div><h3>Nexus Command Centre</h3><p>A local Python app on my MacBook that serves live system metrics through a small API — CPU, RAM, disk, uptime and battery status — with a dashboard view in progress.</p><span class="tag">Python · Local app</span></article>
     <article class="card"><div class="icon">⚙️</div><h3>Ops & automation</h3><p>Hands-on with Linux, Python, Elasticsearch, Logstash and observability — building, debugging and automating real-world systems.</p><span class="tag">Engineering · Ongoing</span></article>
+  </section>
+  <section aria-labelledby="gallery-title">
+    <div class="sectionhead"><h2 id="gallery-title">DeskOS photo wall 📸</h2><a class="upload" href="https://github.com/shravanda/shravan-build-lobby/upload/main/photos" target="_blank" rel="noopener">＋ Add photos on GitHub</a></div>
+    <div class="gallery" id="gallery"><div class="empty">The photo wall is ready. Upload your DeskOS pics using “Add photos” and they’ll appear here automatically after the commit.</div></div>
+    <p class="note">How it works: tap “Add photos”, sign in to GitHub, select your images and commit them to the <code>photos</code> folder. This page automatically loads image files from that folder — no separate hosting account needed.</p>
   </section>
   <div class="note">No “10x founder” claims. Just real experiments, plenty of learning, and the itch to build something fun. Give me a shot of Astra and let's see what happens. ✨</div>
   <footer class="bottom"><span><strong>Shravan</strong> · India</span><span>Curiosity: 100% &nbsp;|&nbsp; Build status: READY</span></footer>
 </main>
+<script>
+(async function loadPhotoWall(){
+  const gallery = document.getElementById('gallery');
+  try {
+    const response = await fetch('https://api.github.com/repos/shravanda/shravan-build-lobby/contents/photos', {headers:{'Accept':'application/vnd.github+json'}});
+    if (!response.ok) throw new Error('Photo folder is not available yet');
+    const files = await response.json();
+    const photos = files.filter(file => file.type === 'file' && /\\.(png|jpe?g|gif|webp|avif)$/i.test(file.name));
+    if (!photos.length) return;
+    gallery.replaceChildren();
+    photos.forEach(file => {
+      const figure = document.createElement('figure');
+      figure.className = 'shot';
+      const img = document.createElement('img');
+      img.src = file.download_url;
+      img.alt = file.name.replace(/[-_]/g,' ').replace(/\\.[^.]+$/,'');
+      img.loading = 'lazy';
+      const caption = document.createElement('figcaption');
+      caption.textContent = img.alt;
+      figure.append(img, caption);
+      gallery.append(figure);
+    });
+  } catch (error) {
+    gallery.innerHTML = '<div class="empty">Photo wall is ready — upload images into the photos folder to start the gallery.</div>';
+  }
+})();
+</script>
 </body>
 </html>
